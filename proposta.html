@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta · Gestão Escolar · EPSPS</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Proposta comercial · EPSPS">
+<meta property="og:description" content="Três pacotes de desenvolvimento de software à medida para a Escola Primária e Secundária Ponta do Sol.">
+<meta property="og:image" content="https://coding-lula.github.io/epsps-portal/capa.jpg">
+<meta property="og:url" content="https://coding-lula.github.io/epsps-portal/proposta.html">
+<style>
+:root{--g:#14532d;--gl:#f0fdf4;--o:#b45309;--ink:#111827;--mut:#6b7280;--line:#cbd5e1}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 "Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#e5e7eb}
+main{max-width:860px;margin:0 auto;background:#fff;padding:36px 40px 130px}
+header{display:flex;justify-content:space-between;gap:24px;border-bottom:3px solid var(--g);padding-bottom:16px;flex-wrap:wrap}
+.kicker{color:var(--o);font-weight:700;font-size:12px;letter-spacing:.06em}
+h1{margin:4px 0;font-size:26px;line-height:1.2}
+.meta{text-align:right;font-size:13px}
+.goal{background:#f8fafc;border-left:4px solid var(--g);padding:12px 16px}
+h2{color:var(--g);font-size:17px;border-bottom:2px solid var(--line);padding-bottom:4px;margin-top:28px}
+h3{font-size:14.5px;margin:16px 0 4px}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tiers label{border:2px solid var(--line);border-radius:8px;padding:10px 12px;cursor:pointer}
+.tiers label:has(:checked){border-color:var(--g);background:var(--gl)}
+.tiers input{position:absolute;opacity:0}
+.tiers label:has(:focus-visible){outline:3px solid var(--o)}
+.tiers b,.tiers span{display:block}
+.tiers .price{font-size:20px;font-weight:700;color:var(--g)}
+.rec{color:var(--o);font-size:11px;font-weight:700}
+.hint,.note{background:#fffbeb;border:1px solid #f59e0b;border-radius:8px;padding:10px 14px;margin:10px 0}
+.pkg{border:2px solid var(--line);border-radius:10px;padding:4px 18px 12px;margin-top:22px}
+.pkg>h2{margin-top:14px;border:0;font-size:19px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pkg>h2 em{font-style:normal;color:var(--o)}
+.incl{background:var(--gl);border-radius:8px;padding:8px 12px;font-weight:600}
+ul.f{padding-left:20px;margin:4px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--g);color:#fff}
+.cmp td:not(:first-child),.cmp th:not(:first-child){text-align:center;width:17%}
+.cmp .on{background:var(--gl);font-weight:700}
+.cmp th.on{background:var(--o)}
+.cmp .grp td{background:#f1f5f9;font-weight:700;color:var(--g);text-align:left!important}
+#bar{position:fixed;bottom:0;left:0;right:0;background:var(--g);color:#fff;padding:12px 20px;display:flex;gap:20px;justify-content:center;align-items:center;flex-wrap:wrap}
+#bar strong{font-size:22px}
+button{background:#fff;color:var(--g);border:0;border-radius:6px;padding:10px 18px;font-weight:700;cursor:pointer}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:20px}
+.sign div{border-top:1px solid var(--ink);padding-top:6px;margin-top:44px;font-size:12px}
+li{margin-bottom:5px}
+[contenteditable]{border-bottom:1px dashed #94a3b8;outline:0}
+@media (max-width:640px){main{padding:20px 16px 170px}.tiers,.two{grid-template-columns:1fr}.meta{text-align:left}.cmp{font-size:11.5px}.cmp td:not(:first-child),.cmp th:not(:first-child){width:auto}}
+@page{size:A4;margin:14mm}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff;font-size:12px}
+  main{max-width:none;padding:0}
+  #bar,.screen{display:none}
+  [contenteditable]{border:0}
+  h2{break-after:avoid;margin-top:18px}
+  tr,li,.keep,.pkg{break-inside:avoid}
+  .pkg{break-inside:auto}
+}
+
+.backbar{position:sticky;top:0;z-index:30;background:#14532d;padding:8px 14px}
+.backbar a{color:#fff;font-weight:700;text-decoration:none;font-size:14px}
+@media print{.backbar{display:none}}
+</style>
+</head>
+<body>
+<div class="backbar"><a href="index.html">← Voltar ao início</a></div>
+<main>
+<header>
+  <div>
+    <div class="kicker">PROPOSTA DE DESENVOLVIMENTO &amp; TERMOS COMERCIAIS</div>
+    <h1>Sistema de Gestão Escolar<br>EPSPS</h1>
+  </div>
+  <div class="meta">
+    <div><b>Preparado para:</b> <span contenteditable="true" spellcheck="false">Diretora Sandra</span>, Escola Primária e Secundária Ponta do Sol (EPSPS)</div>
+    <div><b>Localização:</b> Nampula</div>
+    <div><b>Data:</b> <span id="date"></span></div>
+    <div><b>Validade da proposta:</b> 14 dias</div>
+  </div>
+</header>
+
+<p class="goal"><b>Objetivo:</b> desenvolver, à medida da EPSPS, um sistema de gestão escolar utilizável em telemóvel e computador: propinas, recibos, notas, certificados e comunicação com os encarregados de educação. Nos Pacotes 2 e 3, juntamos o controlo de assiduidade dos funcionários por impressão digital e a reconstrução do sistema que a escola usa hoje. Não vendemos um produto pronto: desenvolvemos software à medida dos processos da escola. O sistema pode ser experimentado na demonstração que acompanha esta proposta.</p>
+
+<section class="screen">
+  <h2>Escolha o seu pacote</h2>
+  <div class="tiers" id="tiers"></div>
+  <div class="hint">Cada pacote inclui tudo o que está no anterior. O preço dos pacotes é o do <b>desenvolvimento de software</b>. O equipamento biométrico (terminal de impressão digital) <b>não está incluído</b> e é tratado à parte (ver Pacote 2).</div>
+</section>
+
+<section class="pkg keep" id="p1">
+  <h2>Pacote 1 · Sistema Personalizado <em>45.000 MT</em></h2>
+  <p>É a solução demonstrada no protótipo: um portal para a escola e para as famílias, com tudo o que se segue.</p>
+  <div class="two">
+    <div>
+      <h3>Famílias e pagamentos</h3>
+      <ul class="f">
+        <li>Portal dos encarregados, com vários educandos numa só conta.</li>
+        <li>Estado das propinas e taxas.</li>
+        <li>Envio de comprovativo de pagamento (foto ou PDF).</li>
+        <li>Sugestão de correspondência de pagamentos: o portal lê data, valor e referência; a Tesouraria confirma sempre.</li>
+        <li>Aprovação pela Tesouraria e <b>recibo digital</b>.</li>
+        <li><b>Envio de recibos e faturas em aberto</b> à família por WhatsApp ou e-mail, com um toque. São documentos internos da escola, sem certificação fiscal.</li>
+        <li>Aulas extras (inscritos e pagamentos).</li>
+        <li>Renovação de matrícula online.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Notas, certificados e comunicação</h3>
+      <ul class="f">
+        <li>Notas lançadas pelos professores.</li>
+        <li><b>Certificados de fim de ano</b>: média dos três trimestres, resultado (aprovado ou não) e certificado para guardar ou enviar.</li>
+        <li>Alertas de notas baixas e de propinas em atraso (na aplicação).</li>
+        <li>Avisos da escola e mensagens entre a escola e os encarregados.</li>
+        <li>Partilha de material pelos professores.</li>
+      </ul>
+      <h3>Funcionamento do sistema</h3>
+      <ul class="f">
+        <li>Aplicação instalável sem loja de aplicações, com uso básico sem internet.</li>
+        <li>Importação da lista de alunos existente (Excel).</li>
+        <li>Exportação de dados (Excel/CSV).</li>
+        <li>Histórico de auditoria (quem fez o quê e quando).</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note"><b>Não incluído:</b> alertas por SMS (mensagens pagas por mensagem a um fornecedor). Podem ser orçamentados à parte, se a escola os quiser.</p>
+</section>
+
+<section class="pkg" id="p2">
+  <h2>Pacote 2 · Reconstrução e Modernização <em>57.000 MT</em></h2>
+  <p class="incl">Inclui tudo o que está no Pacote 1, mais as duas partes seguintes.</p>
+
+  <h3>A. Assiduidade por impressão digital (terminal ZKTeco)</h3>
+  <p>Professores e funcionários registam a entrada e a saída com o dedo num terminal biométrico ZKTeco. O terminal identifica a pessoa e guarda o registo. O nosso sistema recebe esses registos e organiza-os. Não tratamos impressões digitais no sistema: só os registos de entrada e saída.</p>
+  <ul class="f">
+    <li>Importação dos registos de assiduidade a partir da exportação do terminal (ficheiros Excel/CSV).</li>
+    <li>Ficha de assiduidade por funcionário, ligada à ficha do funcionário.</li>
+    <li>Horas de entrada e de saída e histórico.</li>
+    <li>Registo de atrasos e identificação de faltas.</li>
+    <li>Relatórios de assiduidade (por pessoa e por período), exportáveis.</li>
+  </ul>
+  <p><b>Equipamentos previstos:</b> ZKTeco MB10-VL, ZKTeco F7-C ou ZKTeco F18. O modelo exato e o método de integração ficam <b>sujeitos à verificação de compatibilidade</b>. A importação por ficheiro é o método inicial. Uma ligação automática (em tempo real) com o terminal só será proposta se for verificada e acordada por escrito.</p>
+
+  <h3>Compra do terminal: custo separado do software</h3>
+  <div class="note">
+    <b>Os 57.000 MT são o preço do desenvolvimento do software e não incluem o terminal.</b> O preço do software é o mesmo, quer a escola compre o equipamento, quer o compremos nós.
+    <ul class="f">
+      <li><b>Opção 1:</b> a escola compra, por sua conta, um terminal compatível.</li>
+      <li><b>Opção 2:</b> nós compramos o terminal compatível em nome da escola. O valor do equipamento (e do transporte) é apresentado previamente por escrito, com a fatura do fornecedor, e pago pela escola antes da compra.</li>
+    </ul>
+    A instalação física do terminal (fixação, energia e ligação) é confirmada na avaliação de requisitos.
+  </div>
+
+  <h3>B. Análise, reconstrução e modernização do sistema de gestão escolar existente</h3>
+  <p>A escola já usa um sistema de gestão e identificou limitações. Vamos <b>analisar esse sistema, perceber como a escola trabalha e reconstruir, na nossa aplicação feita à medida, o que for acordado</b>, com as melhorias e funcionalidades novas que a escola identificou. Não ligamos funcionalidades de um produto pronto: desenvolvemos uma solução nova à volta dos processos reais da escola.</p>
+  <ul class="f">
+    <li>Análise do sistema existente.</li>
+    <li>Compreensão dos fluxos administrativos.</li>
+    <li>Identificação dos módulos a manter.</li>
+    <li>Reconstrução dos módulos de contabilidade e gestão acordados.</li>
+    <li>Introdução das melhorias e funcionalidades adicionais identificadas pela escola.</li>
+    <li>Integração destes processos na nova aplicação.</li>
+  </ul>
+  <div class="note">
+    <b>Âmbito da reconstrução (condições):</b>
+    <ul class="f">
+      <li>A reconstrução depende de uma <b>avaliação de requisitos</b> feita no início do projeto.</li>
+      <li>Os módulos existentes são avaliados e a <b>escola e o programador acordam quais os módulos a reconstruir</b>.</li>
+      <li>Os entregáveis ficam <b>documentados</b> (lista de módulos e funcionalidades aprovada pelas duas partes).</li>
+      <li>O desenvolvimento segue <b>marcos acordados</b>, com entrega e validação por fases.</li>
+      <li>Qualquer funcionalidade <b>fora do âmbito aprovado</b> exige avaliação e orçamento à parte.</li>
+      <li>O preço de 57.000 MT cobre o âmbito aprovado; não cobre a reconstrução ilimitada do sistema atual.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="pkg" id="p3">
+  <h2>Pacote 3 · Solução Integrada <em>69.000 MT</em></h2>
+  <p class="incl">Inclui tudo o que está no Pacote 2, mais funcionalidades de comunicação, automação e relatórios, simples de usar e de manter.</p>
+  <ul class="f">
+    <li><b>Mensagens de WhatsApp pré-escritas:</b> a secretaria carrega num botão e o WhatsApp abre com a mensagem pronta (lembrete de propina, falta, reunião de pais). A pessoa confirma o envio. <i>Não é uma integração automática com a API do WhatsApp Business.</i></li>
+    <li><b>Notificações por e-mail</b> a encarregados (recibos, avisos e lembretes), dentro dos limites gratuitos do serviço de e-mail.</li>
+    <li><b>Lembretes automáticos de propinas</b> na aplicação, alguns dias antes do vencimento e depois dele, e uma lista diária de "famílias a contactar".</li>
+    <li><b>Modelos de documentos em PDF</b>: declaração de matrícula, convocatória para reunião de pais e carta de cobrança, já preenchidos com os dados do aluno.</li>
+    <li><b>Painel da direção</b> com os números do mês: propinas cobradas e em atraso, assiduidade de funcionários, alunos por turma.</li>
+    <li><b>Relatórios adicionais</b> exportáveis (Excel/PDF): propinas em atraso por turma, mapa mensal de pagamentos e resumo de assiduidade.</li>
+    <li><b>Avisos agendados:</b> a escola escreve o aviso hoje e define o dia em que ele aparece aos encarregados.</li>
+  </ul>
+  <h3>Porque 69.000 MT?</h3>
+  <p>Os três pacotes sobem em degraus iguais de 12.000 MT (45.000, 57.000 e 69.000 MT). O Pacote 2 acrescenta o trabalho de maior valor: reconstruir o sistema atual e ligar a assiduidade biométrica. O Pacote 3 acrescenta funcionalidades de esforço baixo, que poupam tempo à secretaria todos os dias e valorizam o sistema. Como cada uma assenta no que já existe, a escola recebe-as por um valor inferior ao de as encomendar uma a uma mais tarde.</p>
+</section>
+
+<section>
+  <h2>1. Comparação de pacotes</h2>
+  <table class="cmp" id="cmp"></table>
+</section>
+
+<section class="keep">
+  <h2>2. A sua seleção</h2>
+  <p id="summary"></p>
+</section>
+
+<section class="keep">
+  <h2>3. O que o preço cobre</h2>
+  <table>
+    <thead><tr><th>Componente</th><th>Como é tratado</th></tr></thead>
+    <tbody>
+      <tr><td><b>Desenvolvimento de software</b></td><td>Preço do pacote (45.000, 57.000 ou 69.000 MT).</td></tr>
+      <tr><td><b>Avaliação de requisitos</b></td><td>Pacotes 2 e 3: fase inicial, incluída no preço, que termina num documento de âmbito aprovado. Pacote 1: o levantamento de necessidades é incluído no preço.</td></tr>
+      <tr><td><b>Integração</b></td><td>Importação de registos de assiduidade por ficheiro (Excel/CSV), incluída nos Pacotes 2 e 3. Ligação em tempo real: só se for verificada e acordada por escrito.</td></tr>
+      <tr><td><b>Compra de equipamento</b></td><td><b>Fora do preço.</b> Terminal ZKTeco comprado pela escola, ou por nós em nome da escola, com orçamento prévio e pago pela escola.</td></tr>
+      <tr><td><b>Suporte</b></td><td>Incluído durante o período do pacote. Depois, é opcional e orçamentado à parte.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="keep">
+  <h2 id="schedTitle"></h2>
+  <table>
+    <thead><tr><th>Fase</th><th>Atividades</th><th>Marco do cliente</th></tr></thead>
+    <tbody id="sched"></tbody>
+  </table>
+  <p style="color:var(--mut);font-size:12px">Prazos estimados: dependem da rapidez dos comentários e dos materiais e, nos Pacotes 2 e 3, do âmbito aprovado na avaliação de requisitos.</p>
+</section>
+
+<section>
+  <h2>4. Termos comerciais</h2>
+  <ul>
+    <li><b>Pagamento:</b> 50% na assinatura, para iniciar o desenvolvimento; 50% na entrega final e formação. O equipamento biométrico, quando comprado por nós em nome da escola, é pago pela escola antes da compra, em separado.</li>
+    <li><b>Revisões:</b> 2 rondas. O Cliente envia os comentários no prazo de 3 dias úteis em cada ronda. Atrasos nos comentários, nos materiais ou nos pagamentos adiam o cronograma no mesmo número de dias.</li>
+    <li><b>Âmbito:</b> inclui apenas as funcionalidades do pacote escolhido. Novas funcionalidades, ou módulos fora do âmbito aprovado, são avaliados e orçamentados à parte.</li>
+    <li><b>Suporte:</b> durante o período do pacote escolhido, abrange a correção de erros e ajustes a funcionalidades existentes que não correspondam ao uso real da escola. Não inclui funcionalidades novas. Resposta em até 2 dias úteis. A manutenção posterior é opcional e orçamentada à parte.</li>
+    <li><b>Pagamentos das famílias:</b> o sistema não movimenta dinheiro nem se liga aos sistemas bancários. A Tesouraria confirma sempre cada pagamento antes de emitir o recibo.</li>
+    <li><b>Recibos e faturas:</b> os documentos emitidos pelo sistema são documentos internos de gestão da escola. Não substituem uma fatura fiscal certificada.</li>
+    <li><b>Assiduidade biométrica:</b> o terminal faz a identificação; o sistema só processa os registos importados. A escola é responsável por obter o consentimento dos funcionários para o uso das impressões digitais no terminal.</li>
+    <li><b>Uso sem internet:</b> a aplicação abre sem internet, mostra a informação já carregada e guarda comprovativos para envio quando a ligação voltar. Não inclui funcionamento completo offline para todas as operações.</li>
+    <li><b>Custos recorrentes:</b> não cobramos licenças nem mensalidades pelo software. Os custos externos, pagos diretamente pelo Cliente aos fornecedores, são: domínio próprio (cerca de 1.500–2.500 MT/ano) e alojamento ou serviço de e-mail acima dos limites gratuitos (se houver). Os planos gratuitos dependem das condições do fornecedor, que podem mudar. Não há custos de SMS neste projeto.</li>
+    <li><b>Tecnologia:</b> React, Node.js e PostgreSQL/Supabase.</li>
+    <li><b>Propriedade:</b> após o pagamento final, o Cliente detém o código da aplicação e os seus dados.</li>
+    <li><b>Dados dos alunos:</b> o Cliente é responsável por obter as autorizações dos encarregados e por definir quem tem acesso. O programador usa os dados apenas para este projeto. O Cliente deve guardar cópias periódicas através da exportação.</li>
+    <li><b>Requisitos de arranque:</b> e-mail de administração da escola, logótipo em boa resolução, tabela de propinas e taxas, lista de turmas e alunos (Excel) e, nos Pacotes 2 e 3, acesso ao sistema atual e às pessoas que o usam.</li>
+  </ul>
+</section>
+
+<section class="keep">
+  <h2>5. Aprovação</h2>
+  <p id="approval"></p>
+  <div class="sign">
+    <div>Assinatura autorizada da escola (EPSPS), nome e data</div>
+    <div>Assinatura do programador, nome e data</div>
+  </div>
+</section>
+</main>
+
+<div id="bar">
+  <span id="barName"></span>
+  <strong id="total"></strong>
+  <span id="barWeeks"></span>
+  <button onclick="print()">Imprimir / Guardar PDF</button>
+</div>
+
+<script>
+const PK = [
+  {name:'Pacote 1: Sistema Personalizado', price:45000, weeks:13, support:'45 dias'},
+  {name:'Pacote 2: Reconstrução e Modernização', price:57000, weeks:19, support:'60 dias'},
+  {name:'Pacote 3: Solução Integrada', price:69000, weeks:21, support:'75 dias'}
+];
+// [funcionalidade, pacote mínimo]; 0 = título de grupo
+const ROWS = [
+ ['Famílias e pagamentos',0],
+ ['Portal dos encarregados (vários educandos numa conta)',1],
+ ['Estado das propinas e taxas',1],
+ ['Envio de comprovativo e sugestão de correspondência',1],
+ ['Aprovação pela Tesouraria e recibo digital',1],
+ ['Envio de recibos e faturas por WhatsApp ou e-mail',1],
+ ['Aulas extras e renovação de matrícula online',1],
+ ['Notas, certificados e comunicação',0],
+ ['Notas lançadas pelos professores',1],
+ ['Certificados de fim de ano',1],
+ ['Alertas de notas baixas e propinas em atraso',1],
+ ['Avisos e mensagens escola–encarregados',1],
+ ['Partilha de material pelos professores',1],
+ ['Sistema',0],
+ ['Aplicação instalável, com uso básico sem internet',1],
+ ['Importação de alunos, exportação Excel/CSV e auditoria',1],
+ ['Assiduidade e reconstrução',0],
+ ['Assiduidade por impressão digital (terminal ZKTeco, via Excel/CSV)',2],
+ ['Análise, reconstrução e modernização do sistema existente (âmbito acordado)',2],
+ ['Funcionalidades adicionais',0],
+ ['Mensagens de WhatsApp pré-escritas (envio confirmado pela pessoa)',3],
+ ['Notificações por e-mail e lembretes automáticos de propinas',3],
+ ['Modelos de documentos em PDF e avisos agendados',3],
+ ['Painel da direção e relatórios adicionais',3]
+];
+
+const $ = id => document.getElementById(id);
+const mt = n => String(n).replace(/\B(?=(\d{3})+$)/g,'.') + ' MT';
+
+$('date').textContent = new Date().toLocaleDateString('pt-PT');
+$('tiers').innerHTML = PK.map((t,i) =>
+  `<label><input type="radio" name="tier" value="${i+1}" ${i==1?'checked':''}>
+   ${i==1?'<span class="rec">OPÇÃO RECOMENDADA</span>':''}<b>${t.name}</b>
+   <span class="price">${mt(t.price)}</span><span>cerca de ${t.weeks} semanas · suporte ${t.support}</span></label>`).join('');
+
+function render(){
+  const tier = +document.querySelector('[name=tier]:checked').value;
+  const t = PK[tier-1], weeks = t.weeks;
+  const on = n => n == tier ? 'class="on"' : '';
+  const row = (label, cells) => `<tr><td>${label}</td>${cells.map((c,i) => `<td ${on(i+1)}>${c}</td>`).join('')}</tr>`;
+  $('cmp').innerHTML =
+    `<thead><tr><th>Funcionalidade</th>${PK.map((x,i) => `<th ${on(i+1)}>Pacote ${i+1}</th>`).join('')}</tr></thead><tbody>` +
+    row('<b>Investimento (software)</b>', PK.map(x => `<b>${mt(x.price)}</b>`)) +
+    row('Prazo estimado', PK.map(x => `${x.weeks} semanas`)) +
+    ROWS.map(([f,min]) => min ? row(f,[1,2,3].map(n => n >= min ? '✓' : '—')) : `<tr class="grp"><td colspan="4">${f}</td></tr>`).join('') +
+    row('Terminal biométrico', ['—','Fora do preço','Fora do preço']) +
+    row('Suporte após entrega', PK.map(x => x.support)) + '</tbody>';
+
+  $('summary').innerHTML = `<b>${t.name}</b> — ${mt(t.price)} (desenvolvimento de software)` +
+    (tier > 1 ? `<br>O terminal biométrico não está incluído e é orçamentado à parte.` : '') +
+    `<br><b>Total do software: ${mt(t.price)}</b> (${mt(t.price/2)} na assinatura e ${mt(t.price/2)} na entrega).`;
+
+  const adv = tier > 1;
+  const d = 2, r = weeks >= 19 ? 3 : 2;
+  const span = (a,b) => a == b ? `Semana ${a}` : `Semanas ${a}–${b}`;
+  $('schedTitle').textContent = `Cronograma estimado: ${weeks} semanas`;
+  const rows = adv ? [
+    [span(1,2), 'Avaliação de requisitos: análise do sistema existente e dos processos da escola; lista de módulos e funcionalidades.', '<b>Âmbito aprovado</b> por escrito (3 dias úteis).'],
+    [span(3,4), 'Identidade da escola, desenho dos ecrãs e fluxos.', '<b>Revisão 1:</b> aprovação do desenho (3 dias úteis).'],
+    [span(5,weeks-r-1), 'Desenvolvimento por marcos acordados: portal, assiduidade e módulos reconstruídos' + (tier==3 ? ', mais as funcionalidades do Pacote 3.' : '.'), 'Link de testes partilhado com a escola em cada marco.'],
+    [span(weeks-r,weeks-1), 'Testes com dados reais, importação de registos do terminal e ajustes.', '<b>Revisão 2:</b> comentários finais (3 dias úteis).'],
+    [span(weeks,weeks), 'Publicação e formação da equipa.', '<b>Entrega final</b> e início do suporte.']
+  ] : [
+    [span(1,d), 'Identidade da escola, desenho dos ecrãs e fluxos.', '<b>Revisão 1:</b> aprovação do desenho (3 dias úteis).'],
+    [span(d+1,weeks-r-1), 'Desenvolvimento das funcionalidades do pacote.', 'Link de testes partilhado com a escola.'],
+    [span(weeks-r,weeks-1), 'Testes com dados reais e ajustes.', '<b>Revisão 2:</b> comentários finais (3 dias úteis).'],
+    [span(weeks,weeks), 'Publicação e formação da equipa.', '<b>Entrega final</b> e início do suporte.']
+  ];
+  $('sched').innerHTML = rows.map(c => `<tr>${c.map(x => `<td>${x}</td>`).join('')}</tr>`).join('');
+
+  $('approval').innerHTML = `<b>Pacote selecionado:</b> ${t.name} · <b>Total (software):</b> ${mt(t.price)} · <b>Prazo estimado:</b> ${weeks} semanas` + (tier>1 ? ' · <b>Terminal biométrico:</b> orçamento à parte' : '');
+  $('barName').textContent = t.name.split(':')[0];
+  $('total').textContent = mt(t.price);
+  $('barWeeks').textContent = `${weeks} semanas`;
+}
+document.addEventListener('change', render);
+const hm=/^#p([123])$/.exec(location.hash);if(hm)document.querySelector('[name=tier][value="'+hm[1]+'"]').checked=true;
+render();
+</script>
+</body>
+</html>
